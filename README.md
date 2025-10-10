@@ -1,4 +1,4 @@
-# python-first-years-tasks
+# CMPG1112025
 This is a collection of Python programs I coded while learning the basics. 
 Topics covered:
 - Input, processing, and ouput
